@@ -138,14 +138,14 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.4.9",
-          "buildVersion": "929",
-          "date": "2026-12-16T14:06:41Z",
-          "localizedDescription": "What's new in v1.4.9\r\n\r\n📱 iPhone and iPad\r\n- Your own subtitle font works. A font picked in Settings → Subtitles → Font file now shows up in subtitles. Before, the setting changed but subtitles stayed in the system font. ASS subtitles keep their own fonts unless Override styled is on.\r\n- Picture in Picture stays off when you turn it off. With Picture in Picture off under Leaving the app (Settings → Player), iOS could still open the window by itself when you swiped home. Now it can't.\r\n- Firmer haptics for choices. Picking a tab, flipping a switch, changing a filter or a sort order now gives a light tap.",
-          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.4.9/AIOStreams-tvOS.ipa",
-          "size": 25825453,
-          "sha256": "2793d9aabac20a7558306a23bc1e5dd98a1b831fdd7317acdf5d27d0fcefa131",
-          "minOSVersion": "18.0"
+          "version": "1.5.0",
+          "buildVersion": "933",
+          "date": "2026-12-17T05:04:45Z",
+          "localizedDescription": "What's new in v1.5.0\r\n\r\n📱 iPhone and iPad\r\n- Runs on iOS and iPadOS 17.4 and later again. The app needed iOS 18 before, so older iPads on 17.x can install it now.\r\n- Installs on iOS 17.4 to 25 again. Some of the app's playback libraries wrongly said they needed iOS 26, which could stop the app installing on older systems.\r\n- Swipe back works on iPad in any window. Swiping in from the edge of a title's page now goes back to where you were, even when the app isn't full screen (windowed apps, Stage Manager, Split View, Slide Over).\r\n\r\n📺 Apple TV\r\n- Runs on tvOS 17.4 and later again, down from tvOS 18.\r\n\r\n🎬 Both apps\r\n- Player engine update: seeking again while a seek is still loading no longer gets stuck, seek-bar previews appear faster, and fewer hitches when your audio output changes.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.0/AIOStreams-tvOS.ipa",
+          "size": 25838476,
+          "sha256": "a7c685e331c89210e9f1a70c10bd799512b67d0b3e583d42b16c7b71f5f28675",
+          "minOSVersion": "17.4"
         }
       ],
       "appPermissions": {
@@ -468,6 +468,14 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "1.6.2",
+          "date": "2026-12-17",
+          "localizedDescription": "Noonix TV 1.6.2",
+          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.2/Noonix-TV-1.6.2-tvos.ipa",
+          "size": 27194678,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.6.1",
           "date": "2026-12-13",
           "localizedDescription": "Noonix TV 1.6.1",
@@ -497,14 +505,6 @@
           "localizedDescription": "Noonix TV 1.5.2",
           "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.5.2/Noonix-TV-1.5.2-tvos.ipa",
           "size": 27099990,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.5.1",
-          "date": "2026-12-11",
-          "localizedDescription": "Noonix TV 1.5.1",
-          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.5.1/Noonix-TV-1.5.1-tvos.ipa",
-          "size": 27095434,
           "minOSVersion": "26.0"
         }
       ]
@@ -571,10 +571,10 @@
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-14",
+          "date": "2026-12-17",
           "localizedDescription": "Nightly",
           "downloadURL": "https://github.com/yichengchen/ATV-Bilibili-demo/releases/download/nightly/BilbiliAtvDemo-unsigned.ipa",
-          "size": 4586489,
+          "size": 4586478,
           "minOSVersion": "16.0"
         }
       ]
