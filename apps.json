@@ -138,13 +138,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.5.0",
-          "buildVersion": "933",
-          "date": "2026-12-17T05:04:45Z",
-          "localizedDescription": "What's new in v1.5.0\r\n\r\n📱 iPhone and iPad\r\n- Runs on iOS and iPadOS 17.4 and later again. The app needed iOS 18 before, so older iPads on 17.x can install it now.\r\n- Installs on iOS 17.4 to 25 again. Some of the app's playback libraries wrongly said they needed iOS 26, which could stop the app installing on older systems.\r\n- Swipe back works on iPad in any window. Swiping in from the edge of a title's page now goes back to where you were, even when the app isn't full screen (windowed apps, Stage Manager, Split View, Slide Over).\r\n\r\n📺 Apple TV\r\n- Runs on tvOS 17.4 and later again, down from tvOS 18.\r\n\r\n🎬 Both apps\r\n- Player engine update: seeking again while a seek is still loading no longer gets stuck, seek-bar previews appear faster, and fewer hitches when your audio output changes.",
-          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.0/AIOStreams-tvOS.ipa",
-          "size": 25838476,
-          "sha256": "a7c685e331c89210e9f1a70c10bd799512b67d0b3e583d42b16c7b71f5f28675",
+          "version": "1.5.1",
+          "buildVersion": "971",
+          "date": "2026-12-18T00:14:33Z",
+          "localizedDescription": "What's new in v1.5.1\r\n\r\n📱 iPhone and iPad\r\n- Download progress on the Lock Screen and Dynamic Island (iOS 26 and later). iOS shows a progress card while downloads run, with Stop to cancel them. It says Paused or Waiting for Wi-Fi while downloads are held.\r\n- Notifications when downloads finish or fail, grouped when several finish together. Tapping one opens the Downloads page.\r\n- \"Waiting for Wi-Fi\" instead of 0 B when Only on Wi-Fi holds a download on mobile data.\r\n- Downloads pick up where they left off after the app is closed, force quit or reinstalled, and when you turn Only on Wi-Fi off mid-download. They no longer start again from the beginning.\r\n- A download iOS keeps refusing fails with a reason you can retry, instead of retrying endlessly.\r\n- The Picture in Picture button works with Picture in Picture turned off under Leaving the app. The window used to appear only after you swiped home yourself.\r\n- Your avatar shows in the Liquid Glass tab bar even with saved artwork turned off, and your initial no longer flickers to \"Y\" while it loads.\r\n- Long dialogs stay below the status bar and scroll from their top, so nothing is hidden under the clock.\r\n\r\n📺 Apple TV\r\n- Biographies and long overviews scroll. Swipe or click Up and Down in a More popover to read the rest.\r\n- Swiping down during a live channel moves through the controls and hides them only from the bottom row, like swiping up.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.1/AIOStreams-tvOS.ipa",
+          "size": 25862806,
+          "sha256": "ead38a5fb5e962f285eebd97c599e061d30b6de4e97df17738d62521df538421",
           "minOSVersion": "17.4"
         }
       ],
@@ -253,6 +253,14 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "2026.12.17",
+          "date": "2026-12-17",
+          "localizedDescription": "2026.12.17 (79.1)",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/079.1/Plozz-tvos-unsigned.ipa",
+          "size": 79204962,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2026.12.16",
           "date": "2026-12-16",
           "localizedDescription": "2026.12.16 (79)",
@@ -282,14 +290,6 @@
           "localizedDescription": "2026.12.13 (78.1)",
           "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/078.1/Plozz-tvos-unsigned.ipa",
           "size": 78135911,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2026.12.13",
-          "date": "2026-12-13",
-          "localizedDescription": "2026.12.13 (78)",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/078/Plozz-tvos-unsigned.ipa",
-          "size": 78135883,
           "minOSVersion": "18.0"
         }
       ]
@@ -340,6 +340,14 @@
       "versions": [
         {
           "version": "3.0.0",
+          "date": "2026-12-17",
+          "localizedDescription": "Plezy 3.0.0 beta 11",
+          "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.11/plezy-tvos.ipa",
+          "size": 64625179,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "3.0.0",
           "date": "2026-12-15",
           "localizedDescription": "Plezy 3.0.0 beta 10",
           "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.10/plezy-tvos.ipa",
@@ -368,14 +376,6 @@
           "localizedDescription": "Plezy 3.0.0 beta 7",
           "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.7/plezy-tvos.ipa",
           "size": 64583033,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "3.0.0",
-          "date": "2026-12-09",
-          "localizedDescription": "Plezy 3.0.0 beta 6",
-          "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.6/plezy-tvos.ipa",
-          "size": 64319057,
           "minOSVersion": "18.0"
         }
       ]
@@ -468,6 +468,14 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "1.6.3",
+          "date": "2026-12-18",
+          "localizedDescription": "Noonix TV 1.6.3",
+          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.3/Noonix-TV-1.6.3-tvos.ipa",
+          "size": 27220072,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.6.2",
           "date": "2026-12-17",
           "localizedDescription": "Noonix TV 1.6.2",
@@ -497,14 +505,6 @@
           "localizedDescription": "Noonix TV 1.5.3",
           "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.5.3/Noonix-TV-1.5.3-tvos.ipa",
           "size": 27101914,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.5.2",
-          "date": "2026-12-11",
-          "localizedDescription": "Noonix TV 1.5.2",
-          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.5.2/Noonix-TV-1.5.2-tvos.ipa",
-          "size": 27099990,
           "minOSVersion": "26.0"
         }
       ]
@@ -589,6 +589,14 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "0.1.80",
+          "date": "2026-12-17",
+          "localizedDescription": "TwitchUnblock TV 0.1.80",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-80/TwitchUnblockTV-0.1.80.ipa",
+          "size": 3111951,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.79",
           "date": "2026-12-16",
           "localizedDescription": "TwitchUnblock TV 0.1.79 (test)",
@@ -618,14 +626,6 @@
           "localizedDescription": "TwitchUnblock TV 0.1.74",
           "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-74/TwitchUnblockTV.ipa",
           "size": 3094784,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "tv-test-76",
-          "date": "2026-12-12",
-          "localizedDescription": "TwitchUnblock TV 0.1.76 (test)",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-test-76/TwitchUnblockTV.ipa",
-          "size": 3095459,
           "minOSVersion": "16.0"
         }
       ]
@@ -660,7 +660,7 @@
       "versions": [
         {
           "version": "1.22.2",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "localizedDescription": "RetroArch 1.22.2 stable (tvOS)",
           "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/tvos-arm64/RetroArchTV.ipa",
           "size": 416979661,
