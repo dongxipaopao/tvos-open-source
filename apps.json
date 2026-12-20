@@ -138,13 +138,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.5.3",
-          "buildVersion": "983",
-          "date": "2026-12-18T23:12:53Z",
-          "localizedDescription": "AIOStreams 1.5.3\r\n\r\niPhone\r\n- iPhone Duo: the navigation bar in the status column now shows You again, with your profile picture, so the quick menu (Live TV, Downloads, Activity, Calendar, Playlists, Watch together, Settings, Switch profile) is reachable. Before, it showed as a blank button.\r\n- iPhone Duo: the navigation bar now stays in place as you scroll, instead of sliding away and leaving an empty column.\r\n\r\nApple TV\r\n- No changes.",
-          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.3/AIOStreams-tvOS.ipa",
-          "size": 26019258,
-          "sha256": "d58d2ec18b47ad1143df7c21baf950ca1a4870d7e9dc366e17d4c68afe282f68",
+          "version": "1.5.5",
+          "buildVersion": "988",
+          "date": "2026-12-19T21:04:37Z",
+          "localizedDescription": "AIOStreams 1.5.5\r\n\r\nUpdates the playback engine (AetherEngine) to its latest version, keeping Mickey's streaming and audio improvements.\r\n\r\niPhone, iPad & Apple TV\r\n- Live TV recovers better: after a stall or a dropped stream, playback catches back up to live instead of staying behind. Pausing or rewinding live TV still keeps your place.\r\n- Cleaner audio track list: audio tracks the player can't identify are no longer listed.\r\n- Smoother HDR scrubbing: no more hitch while scrubbing through HDR video.\r\n- Faster deinterlacing for 1080i video, such as live TV channels.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.5/AIOStreams-tvOS.ipa",
+          "size": 26176890,
+          "sha256": "4d4c3e2fb928956cd9aa7a37782b8acb02e893409d5adf123b7181e58ae507bd",
           "minOSVersion": "17.4"
         }
       ],
@@ -253,6 +253,22 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "2026.12.19",
+          "date": "2026-12-20",
+          "localizedDescription": "2026.12.19 (79.3)",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/079.3/Plozz-tvos-unsigned.ipa",
+          "size": 81156457,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "2026.12.19",
+          "date": "2026-12-19",
+          "localizedDescription": "2026.12.19 (79.2)",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/079.2/Plozz-tvos-unsigned.ipa",
+          "size": 81104087,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2026.12.17",
           "date": "2026-12-17",
           "localizedDescription": "2026.12.17 (79.1)",
@@ -274,22 +290,6 @@
           "localizedDescription": "2026.12.16 (78.3) — iPhone and iPad",
           "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/078.3/Plozz-tvos-unsigned.ipa",
           "size": 78676819,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2026.12.14",
-          "date": "2026-12-14",
-          "localizedDescription": "2026.12.14 (78.2)",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/078.2/Plozz-tvos-unsigned.ipa",
-          "size": 78530895,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2026.12.13",
-          "date": "2026-12-13",
-          "localizedDescription": "2026.12.13 (78.1)",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/078.1/Plozz-tvos-unsigned.ipa",
-          "size": 78135911,
           "minOSVersion": "18.0"
         }
       ]
@@ -441,6 +441,14 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "1.4.0",
+          "date": "2026-12-20",
+          "localizedDescription": "Bluebox 1.4.0",
+          "downloadURL": "https://github.com/BCYAYAY14/bluebox/releases/download/ipa-1.4.0/Bluebox-tv-1.4.0.ipa",
+          "size": 39567976,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.3.2",
           "date": "2026-12-11",
           "localizedDescription": "Bluebox 1.3.2",
@@ -589,6 +597,22 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "0.1.82",
+          "date": "2026-12-19",
+          "localizedDescription": "TwitchUnblock TV 0.1.82 (test)",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-test-82/TwitchUnblockTV-Test-0.1.82.ipa",
+          "size": 3159477,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "0.1.81",
+          "date": "2026-12-19",
+          "localizedDescription": "TwitchUnblock TV 0.1.81 (test)",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-test-81/TwitchUnblockTV-Test-0.1.81.ipa",
+          "size": 3153596,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.80",
           "date": "2026-12-17",
           "localizedDescription": "TwitchUnblock TV 0.1.80",
@@ -610,22 +634,6 @@
           "localizedDescription": "TwitchUnblock TV 0.1.78 (test)",
           "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-test-78/TwitchUnblockTV.ipa",
           "size": 3112101,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "tv-test-77",
-          "date": "2026-12-15",
-          "localizedDescription": "TwitchUnblock TV 0.1.77 (test)",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-test-77/TwitchUnblockTV.ipa",
-          "size": 3097226,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "tv-74",
-          "date": "2026-12-12",
-          "localizedDescription": "TwitchUnblock TV 0.1.74",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-74/TwitchUnblockTV.ipa",
-          "size": 3094784,
           "minOSVersion": "16.0"
         }
       ]
@@ -660,7 +668,7 @@
       "versions": [
         {
           "version": "1.22.2",
-          "date": "2026-12-18",
+          "date": "2026-12-20",
           "localizedDescription": "RetroArch 1.22.2 stable (tvOS)",
           "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/tvos-arm64/RetroArchTV.ipa",
           "size": 416979661,
