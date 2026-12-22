@@ -138,13 +138,13 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "1.5.6",
-          "buildVersion": "1006",
-          "date": "2026-12-20T13:49:56Z",
-          "localizedDescription": "AIOStreams 1.5.6\r\n\r\nBrings lossless audio passthrough to Apple TV, with a choice of which formats go to your receiver, and updates the playback engine (AetherEngine) to its latest version.\r\n\r\nApple TV\r\n- Lossless bitstream passthrough (experimental): Dolby TrueHD (including Atmos) and DTS-HD MA (including DTS:X) can now go to your receiver or soundbar untouched, alongside Dolby Digital, Dolby Digital Plus and DTS. Works best with the Apple TV plugged directly into the receiver or soundbar.\r\n- Choose your formats: Settings › Audio › Output › Formats picks which formats are passed through; the rest are decoded as before. A new DTS-HD over eight channels switch sends DTS-HD whole.\r\n- Cleaner, faster starts: no more buzzing or clicks with Dolby Digital, Dolby Digital Plus and DTS when a video starts, resumes or seeks, and passthrough starts a few seconds sooner.\r\n- Object audio and passthrough together: Object audio now renders the formats you don't pass through, so you can pass Dolby Digital Plus through and still get rendered Atmos from TrueHD.\r\n- Lossless tracks first: when a video has a lossy and a lossless track in the same language, the lossless one is picked.\r\n\r\niPhone & iPad\r\n- Smoother streaming: the player now buffers three minutes ahead, up from about 40 seconds, to ride out a weak connection.\r\n\r\nBoth apps\r\n- Software player cache: a new setting in Settings › Player chooses where the software player keeps video: Automatic, Memory or Disk.\r\n- Live TV catches up more reliably after a stall.\r\n- Caption names: captions in live and HLS streams show their own names (like CC1 and CC2), not just their language.\r\n- Dolby Vision fix: a Dolby Vision video missing its Dolby Vision data now plays as HDR, not failing.",
-          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.6/AIOStreams-tvOS.ipa",
-          "size": 26294367,
-          "sha256": "196f916c0ed3090c5e291a19d3c48db3cb4908dfe22e6d1329dccd4958465aa3",
+          "version": "1.5.7",
+          "buildVersion": "1007",
+          "date": "2026-12-21T13:10:23Z",
+          "localizedDescription": "AIOStreams 1.5.7\r\n\r\nUpdates the playback engine (AetherEngine) to its upcoming 7.85.0, keeping Mickey's streaming and audio improvements.\r\n\r\niPhone, iPad & Apple TV\r\n- Correct 7.1 surround: side and rear speakers are no longer swapped when 7.1 audio is decoded in software.\r\n- Better recovery: a video that fails before it starts showing now recovers at the right position instead of starting over.\r\n- Seeking after the end: seeking once a video has finished now works again.\r\n- Accurate colours: SDR video played by the software player keeps its correct colours.",
+          "downloadURL": "https://github.com/wizaarddlabs/aiostreams-applebuilds/releases/download/v1.5.7/AIOStreams-tvOS.ipa",
+          "size": 26515488,
+          "sha256": "025bfd3ac30bbd57876a65923712ff2d2b48b0e91077b14b47c20e961c45e192",
           "minOSVersion": "17.4"
         }
       ],
@@ -579,10 +579,10 @@
       "versions": [
         {
           "version": "1.0",
-          "date": "2026-12-17",
+          "date": "2026-12-21",
           "localizedDescription": "Nightly",
           "downloadURL": "https://github.com/yichengchen/ATV-Bilibili-demo/releases/download/nightly/BilbiliAtvDemo-unsigned.ipa",
-          "size": 4586478,
+          "size": 4590167,
           "minOSVersion": "16.0"
         }
       ]
@@ -668,7 +668,7 @@
       "versions": [
         {
           "version": "1.22.2",
-          "date": "2026-12-21",
+          "date": "2026-12-22",
           "localizedDescription": "RetroArch 1.22.2 stable (tvOS)",
           "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/tvos-arm64/RetroArchTV.ipa",
           "size": 416979661,
