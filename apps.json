@@ -605,6 +605,14 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "0.1.97",
+          "date": "2026-12-24",
+          "localizedDescription": "TwitchUnblock TV 0.1.97 (test)",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/tv-test-97/TwitchUnblockTV-Test-0.1.97.ipa",
+          "size": 3176608,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.95",
           "date": "2026-12-23",
           "localizedDescription": "TwitchUnblock TV 0.1.95 (test)",
@@ -634,14 +642,6 @@
           "localizedDescription": "TwitchUnblock TV 0.1.87 (test)",
           "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/tv-test-87/TwitchUnblockTV-Test-0.1.87.ipa",
           "size": 3179475,
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.1.86",
-          "date": "2026-12-22",
-          "localizedDescription": "TwitchUnblock TV 0.1.86 (test)",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/tv-test-86/TwitchUnblockTV-Test-0.1.86.ipa",
-          "size": 3178580,
           "minOSVersion": "16.0"
         }
       ]
@@ -676,7 +676,7 @@
       "versions": [
         {
           "version": "1.22.2",
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "localizedDescription": "RetroArch 1.22.2 stable (tvOS)",
           "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/tvos-arm64/RetroArchTV.ipa",
           "size": 416979661,
