@@ -23,6 +23,16 @@
       },
       "versions": [
         {
+          "version": "2.1.5",
+          "buildVersion": "30",
+          "date": "2026-12-25",
+          "localizedDescription": "Stremio 2.1.5 (build 30).",
+          "downloadURL": "https://dl.strem.io/apple/2.1.5b30/tvos/stremio_tvOS.ipa",
+          "size": 81365447,
+          "sha256": "e129083c7dc2d2c8201f88c57736464b96f168b5e2cd0b08a293b6e3d4d0636c",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.1.4",
           "buildVersion": "29",
           "date": "2026-12-07",
@@ -61,23 +71,13 @@
           "size": 74791649,
           "sha256": "bb14f9ac9eb59d828c8e95228d438e93b942d76785cb20d5e655c014c20f8eaf",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "2.1.0",
-          "buildVersion": "24",
-          "date": "2026-10-21",
-          "localizedDescription": "New\n\n- Calendar with month navigation and a daily agenda of upcoming episodes.\n- Discover previews: tap a title to see its details inline, with trailer, library, watched and rating actions, without leaving Discover.\n- Add-ons that receive your watch activity now show a warning and ask you to confirm before you install them.\n- Support for foldable iPhones, with adaptive layouts for playback, login, account, profile picker and stream lists that keep content clear of the camera area.\n- Hover, focus and press feedback on posters.\n\nRedesigned\n\n- Settings: grouped by task, with dedicated pages and adaptive sidebar navigation.\n- Title details: richer metadata, new action buttons, artwork that fades into the background and a consistent info line for episodes.\n- Player controls on iOS and macOS, with adaptive layouts, glass styling and refreshed Next Episode and Skip Intro popups.\n- Subtitle menu: picking a language now selects its first subtitle automatically.\n- Subtitle Live Sync (Supporters): cue search, applied delay and cue timing details.\n- Profile picker (Supporters) on iOS.\n- Native menus replace the custom dropdown sheets on iOS and macOS.\n- Poster sizes and loading placeholders now match across all catalogs.\n- Updated add-ons icon in the navigation bar and profile menu.\n\nImprovements\n\n- Discover shows every filter a catalog supports, sizes its filter bar to fit and shows an error when a page fails to load.\n- Discover shows a loading indicator while more titles load and keeps your focus in place.\n- Stream lists tell apart several configured copies of the same add-on.\n- Library keeps its state when you switch tabs and shows a loading state until it's ready.\n- Downloads: better retries and HTTP error handling. Resuming works correctly after a cancel, and storage cleanup only touches downloads.\n- Settings stays in sync with the app: external player choices, Low Data Mode status and stream filter presets.\n- Settings shows subtitle opacity as a percentage, rows show their current value, and only player options your device supports are listed.\n- Your seek duration setting is now used everywhere, including hold-to-seek.\n- Cinemeta configuration opens inside the app.\n- Faster title details, stream lists, player and subtitle rendering.\n- On iPad and Mac, selecting the current sidebar item again behaves like tapping the current tab.\n- On iPad, action menus open from the button you tapped.\n- Larger close buttons, toolbars that follow the app's tint, and chip rows that fade out at the edges.\n\nFixes\n\n- Subtitles: fixed overlapping cues, automatic track selection (including embedded tracks), style changes not applying, format detection, handling of broken files and duplicate subtitle entries.\n- More reliable video file matching for subtitles.\n- Audio fallback now respects your secondary language preference.\n- Catalog titles no longer repeat across pages.\n- Fixed Discover filters, catalog links, navigation state and scroll position when you open a new catalog.\n- Player: fixed it reporting ready too early, wrong loading transitions, timeline marker positions, native player presentation, the navigation bar showing during playback and back button spacing on iPhone. Also fixed the Next Episode popup on narrow screens and leftover screens after closing the player.\n- External players no longer leave stale callbacks behind after playback.\n- No more misleading error messages while offline, and better handling of library sync errors.\n- Login: fixed placeholders, the password visibility toggle, keyboard focus, cancelling link login and the sign-in button position on Mac.\n- Opening an episode directly keeps series navigation, and episode progress bars are correct.\n- Spoiler episode thumbnails stay blurred.\n- Fixed where catalog loading rows appear, the watched indicator overlapping badges and poster selection sticking after a tap on iPhone.\n- Settings: fixed layout after rotation on iPad, dropdown sizing and rows collapsing with an avatar.\n- Fixed tool\n\n(truncated)",
-          "downloadURL": "https://dl.strem.io/apple/2.1.0b24/tvos/stremio_tvOS.ipa",
-          "size": 74745267,
-          "sha256": "7af9e474a5566a295a52013c7f66d9285264b395197b5018ed2c1d29fbf7104f",
-          "minOSVersion": "15.0"
         }
       ],
-      "version": "2.1.4",
-      "versionDate": "2026-12-07",
-      "versionDescription": "Features\n\n- Added subtitle Auto Sync in the player to automatically align subtitle timing with the video.\n- Added instant title suggestions and recent search history to Search.\n- Redesigned the Downloads page with updated filters, cards, progress controls, and Liquid Glass styling on supported systems.\n- Added a configurable Profile Lock timeout setting for master profiles.\n- Updated iOS add-on discovery to use the shared community add-on catalog.",
-      "downloadURL": "https://dl.strem.io/apple/2.1.4b29/tvos/stremio_tvOS.ipa",
-      "size": 78033205,
+      "version": "2.1.5",
+      "versionDate": "2026-12-25",
+      "versionDescription": "Stremio 2.1.5 (build 30).",
+      "downloadURL": "https://dl.strem.io/apple/2.1.5b30/tvos/stremio_tvOS.ipa",
+      "size": 81365447,
       "minOSVersion": "15.0"
     },
     {
@@ -89,6 +89,13 @@
       "iconURL": "https://raw.githubusercontent.com/bobsupra/NuvioTVOS/refs/heads/main/nuviotvos-icon.png",
       "tintColor": "007AFF",
       "versions": [
+        {
+          "version": "3.6.1",
+          "date": "2026-12-25T21:02:12Z",
+          "localizedDescription": "## tvOS Beta 3.6.1\n\n> **Install:** [NuvioTV-3.6.1-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.6.1/NuvioTV-3.6.1-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Recognize Openings & Endings by Sound\n\n- **On-Device Song & Intro Matching (#1071):** Automatically recognizes openings and endings by sound using on-device ShazamKit matching for 14,600+ anime songs and learned TV intros/outros so Skip buttons fit every release with zero extra bandwidth (enabled by default on AetherEngine).\n- **One-Time Share Prompt & Anime Filler Auto-Skip:** Clarifies sharing choices with a one-time prompt on Home after updating, and adds **filler** and **recap** episode tags with optional auto-skipping.\n\n### Downloads, NAS (WebDAV) & Live TV Recording\n\n- **Background Downloads (#1051):** Hold Select on a supported source (direct links, plugin/AIOStreams files, and cached Real-Debrid, Premiumize, or TorBox torrents) and choose **Download**. Downloads continue via tvOS background `URLSession` even while Nuvio is closed or Apple TV sleeps.\n- **Downloads Screen & Progress Indicators:** Added a dedicated (and hideable) **Downloads** tab with pause, resume, delete, and local playback, plus optional corner progress and paused-player progress indicators.\n- **NAS Saving (WebDAV) & TV Guide Recording:** Automatically offload finished downloads to a NAS over WebDAV (with Keychain credentials and intact verification before removing the local copy), and record live or upcoming programs from the TV guide (archive or MPEG-TS).\n\n### Voice Search, Built-In Browser & Desktop Settings\n\n- **Voice Search & Commands (#995, #1050):** Press and hold the Siri Remote microphone button to search titles or trigger playback, navigation, and download commands (`\"pause downloads\"`, `\"open downloads\"`, `\"download Shrek\"`). Includes an easy-to-browse command list in Settings.\n- **Built-in Add-on & atvloadly Browser (#971):** Configure and install add-ons or open `atvloadly` directly inside Apple TV.\n- **Optional Desktop Settings Layout (#650):** Groups Settings into **You**, **Look**, **Media**, **Services**, and **System** pages with section headings (off by default; kept on this Apple TV).\n- **Discover Sidebar & What's New:** Added a **Discover** sidebar tab, moved **Experience & Setup** under **Account & Profiles**, refreshed **What's New** for 3.6.1, and turned **Background Trailers** on by default (#1047).\n\n### Playback, AetherEngine 7.86+, FFmpegBuild 4.2.2 & Audio\n\n- **AetherEngine & FFmpeg Upgrades:** Updated AetherEngine to `4b183146b` (`7.86.0+`), `FFmpegBuild` to `4.2.2`, and added hardware decoding for full-range 4K DV5 stills.\n- **Audio Bitstream & Spatial Audio Defaults:** Set the default Atmos & DTS:X Spatial Audio layout to `7.1.4`, added a **DTS-HD + Compressed** bitstream preset, wired **Decode DTS:X** and **Anime4K Line Art** options, yielded SDR upscaling to native Atmos with SW Path status, folded subwoofer bass only on stereo routes (#993), and released `AVAudioSession` on stop.\n- **Seek, Bridge & History Fixes:** Direct streams keep read-ahead with Fast VOD Start (#1069), live streams and sources with headers route through the MPV bridge again (#1068), playback history saves reliably on real hardware (#1057), `keepsAudioRunningWhilePaused` compiles in Release (#992), Now Playing publishes on the software video route (#989), and player controls run smoother with no Calendar work during playback (#1064).\n\n### Subtitles & AutoSubSync\n\n- **Non-English Sync by Audio (#987, #1008):** Added non-English **Sync by Audio** support using Apple's speech recognition first with **Cohere Nano** fallback, plus **Ultra** timing mode.\n- **Frame-Timed ASS & Robustness:** Timed ASS subtitles by the video's frames on every route (#988), preserved queued subtitle lines (#994), treated HIDIVE subtitle style as dialogue, retained accented letters in synced non-UTF-8 files (#1039), gracefully moved on when an add-on subtitle fails (#1031), and allowed retrying model downloads on select (#1029).\n\n### IPTV, Calendar, Streams, Sync & Stability\n\n- **IPTV Diagnostics & Guide Speed:** Added a **Source Load Status** tab with sanitized Xtream diagnostics, HTTP-to-HTTPS redirect support and rate-limit classification, M3U header suffix playback (#1049), single-feed live retry (#1048), M3U catch-up templates (#1040), much faster XMLTV guide parsing (#1038), and accurate Home programme display (#1003).\n- **Calendar, Tracking & Ratings:** Fixed Calendar crashes and dropped titles while drastically cutting TMDB requests and adding Simkl air times (#1009, #990), added optional 30s tracking add-on playback heartbeats, showed IMDb ratings without MDBList (#1032), aligned SeriesGraph episode ratings, and loaded AniList favourites past page 1 (#1016).\n- **Usenet, Streams, Performance & Localization:** Matched the add-on's named file inside Usenet season packs (#981), reused Home's add-on manifests (#1063), checked preferred streams only on result changes (#1070), capped the poster cache at 200 MB (#1059), staged off-screen row building (#1056), saved sync accounts only on change (#1058), loaded every Discover catalog title (#1002), kept SMB scans/titles profile-scoped (#1025, #1046), unstuck Plex sync after profile switches (#1007), fixed profile avatar/color edits (#997, #1018, #1019), and added 403 localized strings across all 38 languages.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.\n",
+          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.6.1/NuvioTV-3.6.1-unsigned-release.ipa",
+          "size": 129091638
+        },
         {
           "version": "3.6.0",
           "date": "2026-12-20T22:05:27Z",
@@ -116,13 +123,6 @@
           "localizedDescription": "## tvOS Beta 3.5.7\n\n> **Install:** [NuvioTV-3.5.7-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.7/NuvioTV-3.5.7-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### Playback Engines, FFmpeg n9 & AirPlay Video\n\n- **AetherEngine 7.79.0 & FFmpeg n9:** Upgraded AetherEngine and vendored `FFmpegBuild` libraries to FFmpeg n9, adding live HLS fMP4 (`EXT-X-MAP` / CMAF) ingest, AirPlay receiver video transcoding for software-decoded codecs (AV1, VP9, MPEG-2, VC-1), Blu-ray `discPlaylist` selection/probing, and optional early container font attachment reads.\n- **MPVKit Dynamic Framework Isolation:** Upgraded `MPVKit` and packaged it as a dynamic `MPVKitDynamic.framework` so its internal FFmpeg n9.0.2 symbols remain cleanly isolated from AetherEngine's FFmpeg frameworks.\n- **AutoCrop Subtitles, Runway HUD & PiP Polish:** Added `AutoCrop` picture-fill geometry support for subtitle overlays, added a `Runway` readout to the Debug HUD, prevented yielded thumbnail extractions from counting as decode failures in `SeekPreviewLane`, and improved Picture-in-Picture surface rebinding.\n\n### IPTV Sports Hub, VOD, Multiview & Channel Controls\n\n- **Sports Hub, VOD & Multiview Player Flows:** Expanded in-player live channel, Sports Hub, IPTV VOD, and multiview playback flows with dedicated multiview and Sports Hub test coverage.\n- **Channel Sort Order & Quick Toggle:** Added per-profile IPTV channel sorting (**Default**, **A–Z**, **Z–A**) via a Sort pill in the channel list header and IPTV Settings.\n- **Sidebar Focus Lock & Stalker XUI Fixes:** Locked sidebar return focus to the active IPTV tab when leaving content, improved Stalker `create_link` resolution for XUI/Ministra `/play/live.php` and `play_token=` channels (`ffrt http://localhost/ch/<id>`), and rejected broken empty `stream=` responses.\n\n### Subtitles, Cloud Library & Server Integration\n\n- **Canonical Subtitle IDs for Cloud & Media Servers:** Added `SubtitleLookupResolver` and `CloudPlaybackSelection` filename/episode parsing so Cloud Library files, Plex legacy GUIDs, Jellyfin provider IDs, and local/SMB items resolve canonical IMDb + episode IDs for external subtitle add-ons and plugins.\n- **Extended Add-on & AIOStreams Timeouts:** Increased default add-on stream timeouts to 60 seconds (and 75 seconds for hosted AIOStreams) so slower cold scraper searches complete reliably.\n\n### Collections, Details & Plugin Stability\n\n- **Streamlined Collection Folder Browsing:** Added host-grouped concurrent catalog lanes, automatic transient retries, and immediate Home-style skeleton placeholder rows while collection folders load.\n- **Smart Source Focus & Rewatch Resume:** Initial stream focus under Default sort now waits while higher-ranked add-ons are still loading (#887), and in-progress movie rewatches resume cleanly from the Details page and source list (#884).\n- **Early Plugin Response Size Guard:** Aborts oversized plugin fetches cleanly as soon as `Content-Length` or incoming data exceeds the 20 MB limit instead of buffering gigabytes in memory (#881).\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.\n",
           "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.7/NuvioTV-3.5.7-unsigned-release.ipa",
           "size": 115544912
-        },
-        {
-          "version": "3.5.6",
-          "date": "2026-12-06T18:41:08Z",
-          "localizedDescription": "## tvOS Beta 3.5.6\n\n> **Install:** [NuvioTV-3.5.6-unsigned-release.ipa](https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.6/NuvioTV-3.5.6-unsigned-release.ipa) requires a compatible tvOS development or sideloading signing workflow before installation.\n\n> **New beta alerts:** [Manage notifications](https://github.com/bobsupra/NuvioTVOS/subscription) → choose **Custom → Releases** · [Report a bug or suggest an idea](https://github.com/bobsupra/NuvioTVOS/issues/new/choose)\n\n> **Join the community:** [NuvioTVOS Discord](https://discord.gg/2YnNr2xmnJ) — chat, get help, report bugs, and share ideas.\n\n### CloudStream Extensions on Apple TV (CS3Bridge)\n\n- **On-Device CloudStream Repositories:** Add CloudStream extension repositories directly in **Settings → Plugins** alongside Nuvio plugins. Enabled extensions convert from Android DEX to Java classes on Apple TV and execute inside OpenJDK's Zero VM via `CS3Bridge`.\n- **Streams, Catalogs, Search & Settings:** Provides streams across titles (with AniList matching for anime), extension catalogs and search, per-extension settings (both on TV and via the web setup page), `WKWebView` bot-check/resolver support, and per-extension logs.\n- **Cancelable Background Conversion:** Shows conversion progress, supports cancellation, pauses ongoing searches when video playback starts, and downloads the ~40 MB runtime engine on first CloudStream use from a pinned checksummed release.\n\n### Synchronized External Audio Tracks (AetherEngine)\n\n- **Secondary Dub & External Audio Streaming:** Pair a separate VOD audio/dub stream with the primary video stream in AetherEngine so you keep Dolby Vision, HDR10+, and frame-rate matching intact while playing an external soundtrack.\n- **Automatic Acoustic Sync & Offset Tuning:** Aligns external audio against the primary soundtrack automatically via `ExternalAudioSynchronizer`, with manual offset fine-tuning and resync controls in the player.\n- **Preferred Secondary Audio Settings:** Added **Preferred Secondary Audio** and prioritization toggles in **Settings → Playback** to rank and match secondary audio sources automatically.\n\n### Native IPTV Multiview, Sports Hub, Catch-Up & VOD\n\n- **IPTV Multiview:** Watch multiple live channels simultaneously in customizable multiview layouts with seamless live handoff and quick audio focus switching.\n- **Sports Hub & League Preferences:** Browse live and upcoming sports events with per-profile league filtering and priority ranking.\n- **Stalker Portals, Catch-Up & IPTV VOD:** Added Stalker/MAC portal client support, TV archive / catch-up URL playback, grouped channel views, Movies & Series VOD library indexing, in-player live channel & zapper panels, and **Phone Setup** QR/web onboarding.\n\n### Usenet Disc Folders, Subtitles, Priorities & Fast Start\n\n- **Blu-ray Folder (`BDMV`) Disc Playback:** Opens Blu-ray folder releases as full discs with main-title playlists, chapters, and track languages.\n- **External Subtitles in NZBs:** Automatically discovers and serves `.srt`, `.ass`, `.ssa`, `.vtt`, and `.sub` subtitle files posted beside videos in NZBs (including PAR2-restored filenames).\n- **3-Volume Fast RAR Startup & Resume Read Cache:** Starts 6+ volume single-file stored RAR sets from just 3 volumes and remembers initial MP4/MKV header and resume read offsets beside the NZB for faster restarts.\n- **Server Priorities & Shared Fetching:** Configure Usenet server priorities (1–5) so servers of the same priority share article downloads while lower-priority backups only fill missing articles.\n- **Smart NZB Cache, 429 Cooldown & Availability Sorting:** Extends NZB cache lifetime by last use, respects indexer HTTP 429 cooldowns, moves known incomplete releases to the bottom without losing focus, and optionally lists played releases first.\n\n### Playback, Subtitles, Cache & Debug HUD\n\n- **Full-Screen Until End Post-Play:** Keeps movies full screen until playback completes, displaying a non-intrusive `PostPlayPreviewCard` in the top-right corner instead of shrinking the video early.\n- **Live Download Speed & Cache Indicator:** Added real-time download speed and Hybrid Disk Cache status indicators to the Debug HUD, improved torrent scheduling, and reused cached debrid/StremThru data on reopen.\n- **Sources Panel Stream Cards:** In-player **Sources** panel now renders full `TvStreamCard` items with badges and add-on logos, waits 30 seconds for hosted AIOStreams instances, and preserves exact add-on order for episode Priority Mode streams.\n- **RTL Subtitle Punctuation & Sync Alignment:** Automatically restores reading-order punctuation on pre-flipped Hebrew and Arabic subtitles and improves subtitle auto-sync alignment.\n- **Pause Wall Clock & Scene Recovery:** Added a profile-synced **Show current time** setting on the pause overlay, improved Scene frame capture recovery and Watch Party panels, and enhanced Actor Recognition diagnostics.\n\n### Home, Details, Search & Liquid Glass Accessibility\n\n- **Collections in Sidebar & Jellyfin/Emby Browsing:** Added Collections directly to the sidebar navigation, a **Retry** button on failed collection folder loads, a **Show Poster** toggle for the Details hero, and improved Jellyfin/Emby collection browsing.\n- **Progressive Search & Persistent History:** Streams search results incrementally as sources respond without blocking the UI, backed by persistent per-profile search history.\n- **Liquid Glass & Accessibility Polish:** Respects **Reduce Transparency** and **Increase Contrast**, prevents layered glass-on-glass artifacts and transport glass blending at rest, and checks device Liquid Glass support on focused cards.\n- **Catalog Caching & Navigation Performance:** Added conditional HTTP `ETag`/`If-Modified-Since` caching for add-on catalogs/metas, fast-scroll Home row building, instant trailer exit artwork restoration, standard-range Top Shelf rendering, and off-lock `UserDefaults` writes.\n\n### Known issues\n\n- Picture in Picture requires a supported Apple TV 4K / tvOS 15+ device.\n- Physical Apple TV playback, HDMI/HDR/Dolby Vision, AirPlay receivers, Atmos hardware, and live-TV paths still need real-device validation; the Apple TV Simulator cannot play AV1.\n",
-          "downloadURL": "https://github.com/bobsupra/NuvioTVOS/releases/download/tvos-beta-3.5.6/NuvioTV-3.5.6-unsigned-release.ipa",
-          "size": 105849969
         }
       ]
     },
@@ -441,6 +441,14 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "1.4.2",
+          "date": "2026-12-25",
+          "localizedDescription": "Bluebox 1.4.2",
+          "downloadURL": "https://github.com/aloosely/bluebox/releases/download/ipa-1.4.2/Bluebox-tv-1.4.2.ipa",
+          "size": 39629774,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "1.4.1",
           "date": "2026-12-23",
           "localizedDescription": "Bluebox 1.4.1",
@@ -484,6 +492,30 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "1.8.2",
+          "date": "2026-12-26",
+          "localizedDescription": "Noonix TV 1.8.2",
+          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.2/Noonix-TV-1.8.2-tvos.ipa",
+          "size": 27475308,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-12-26",
+          "localizedDescription": "Noonix TV 1.8.1",
+          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.1/Noonix-TV-1.8.1-tvos.ipa",
+          "size": 27476067,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-12-25",
+          "localizedDescription": "Noonix TV 1.8.0",
+          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.0/Noonix-TV-1.8.0-tvos.ipa",
+          "size": 27431507,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.7.0",
           "date": "2026-12-20",
           "localizedDescription": "Noonix TV 1.7.0",
@@ -497,30 +529,6 @@
           "localizedDescription": "Noonix TV 1.6.3",
           "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.3/Noonix-TV-1.6.3-tvos.ipa",
           "size": 27220072,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.6.2",
-          "date": "2026-12-17",
-          "localizedDescription": "Noonix TV 1.6.2",
-          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.2/Noonix-TV-1.6.2-tvos.ipa",
-          "size": 27194678,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.6.1",
-          "date": "2026-12-13",
-          "localizedDescription": "Noonix TV 1.6.1",
-          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.1/Noonix-TV-1.6.1-tvos.ipa",
-          "size": 27175760,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.6.0",
-          "date": "2026-12-12",
-          "localizedDescription": "Noonix TV 1.6.0",
-          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.6.0/Noonix-TV-1.6.0-tvos.ipa",
-          "size": 27170792,
           "minOSVersion": "26.0"
         }
       ]
@@ -676,7 +684,7 @@
       "versions": [
         {
           "version": "1.22.2",
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "localizedDescription": "RetroArch 1.22.2 stable (tvOS)",
           "downloadURL": "https://buildbot.libretro.com/stable/1.22.2/apple/tvos-arm64/RetroArchTV.ipa",
           "size": 416979661,
