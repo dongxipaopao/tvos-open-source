@@ -253,6 +253,30 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "082.8",
+          "date": "2027-01-02",
+          "localizedDescription": "2027.1.2 (82.8)",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.8/Plozz-tvos-unsigned.ipa",
+          "size": 100665479,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "082.7",
+          "date": "2027-01-01",
+          "localizedDescription": "2027.1.1 (82.7)",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-tvos-unsigned.ipa",
+          "size": 100235146,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "082.6",
+          "date": "2027-01-01",
+          "localizedDescription": "2027.1.1 (82.6)",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.6/Plozz-tvos-unsigned.ipa",
+          "size": 100237748,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2026.12.31",
           "date": "2026-12-31",
           "localizedDescription": "2026.12.31 (82.4)",
@@ -266,30 +290,6 @@
           "localizedDescription": "2026.12.30 (82.3)",
           "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.3/Plozz-tvos-unsigned.ipa",
           "size": 98477098,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2026.12.30",
-          "date": "2026-12-31",
-          "localizedDescription": "2026.12.30 (82.2)",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.2/Plozz-tvos-unsigned.ipa",
-          "size": 98610318,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2026.12.30",
-          "date": "2026-12-31",
-          "localizedDescription": "2026.12.30 (82.1)",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.1/Plozz-tvos-unsigned.ipa",
-          "size": 98610578,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "2026.12.23",
-          "date": "2026-12-23",
-          "localizedDescription": "2026.12.23 (81)",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/081/Plozz-tvos-unsigned.ipa",
-          "size": 96066856,
           "minOSVersion": "18.0"
         }
       ]
@@ -348,6 +348,14 @@
       "versions": [
         {
           "version": "3.0.0",
+          "date": "2027-01-01",
+          "localizedDescription": "Plezy 3.0.0 beta 16",
+          "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.16/plezy-tvos.ipa",
+          "size": 64947314,
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "3.0.0",
           "date": "2026-12-30",
           "localizedDescription": "Plezy 3.0.0 beta 15",
           "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.15/plezy-tvos.ipa",
@@ -376,14 +384,6 @@
           "localizedDescription": "Plezy 3.0.0 beta 12",
           "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.12/plezy-tvos.ipa",
           "size": 64630186,
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "3.0.0",
-          "date": "2026-12-17",
-          "localizedDescription": "Plezy 3.0.0 beta 11",
-          "downloadURL": "https://github.com/edde746/plezy/releases/download/3.0.0-beta.11/plezy-tvos.ipa",
-          "size": 64625179,
           "minOSVersion": "18.0"
         }
       ]
@@ -500,6 +500,14 @@
       "tintColor": "007AFF",
       "versions": [
         {
+          "version": "2.2.0",
+          "date": "2027-01-02",
+          "localizedDescription": "Noonix TV 2.2.0",
+          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v2.2.0/Noonix-TV-2.2.0-tvos.ipa",
+          "size": 25713928,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.0",
           "date": "2026-12-30",
           "localizedDescription": "Noonix TV 2.1.0",
@@ -529,14 +537,6 @@
           "localizedDescription": "Noonix TV 1.9.0",
           "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.9.0/Noonix-TV-1.9.0-tvos.ipa",
           "size": 27539219,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.8.6",
-          "date": "2026-12-28",
-          "localizedDescription": "Noonix TV 1.8.6",
-          "downloadURL": "https://github.com/dzeliks/noonix-tv/releases/download/v1.8.6/Noonix-TV-1.8.6-tvos.ipa",
-          "size": 27480647,
           "minOSVersion": "26.0"
         }
       ]
